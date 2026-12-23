@@ -1,0 +1,6 @@
+{
+  "name": "에듀콤 (EDUCOM)",
+  "description": "기업 교육 및 HRD 토탈 솔루션 전문 기업 에듀콤 소개 웹페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
